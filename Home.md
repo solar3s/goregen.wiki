@@ -1,27 +1,42 @@
-Bienvenue !
+[![FR](https://user-images.githubusercontent.com/1699009/26895519-243d689e-4bc2-11e7-8f21-ba912c37d136.png) v.f.](https://github.com/)
 
-This is intended for newcomers to get their Regenbox working, it's not easy but it's definitely do-able, if you have any trouble please holler at us on slack, we will try to help, en français aussi !
+This is a quick overview of how to install the pre-requisite software to successfully get in touch with your own Regenbox via `goregen`  
+
+But first :
 
 Slack
 -----
 
-Rejoignez-nous sur slack / Come meet with us on slack : https://regenbox.slack.com/  
-Récupérez votre invitation / Get invited at : https://jdid.co/regenbox/slack/  
+So far the easiest way to get live help if you're struggling is at https://regenbox.slack.com/  
+To get auto-invited you need to enter your e-mail address here https://jdid.co/regenbox/slack/
 
-In case you should encounter any difficulty on any part of the project, or just to say hi, please come along on slack.
+Obviously if you're not struggling you're also very welcome!
 
-Installation
+Contributing
 ------------
 
-There are 2 pieces of software needed for `goregen` to work  
+The project is oh-so-young and needs help from everyone.  
+Testing and documenting comes to mind, this very wiki for instance needs love & feedback and evolution with the project, any form of contribution to the code-base is also definitely welcome, for now no specifics are in place but usual guidelines apply. In any case, slack.
+
+#### Bug reports
+Should you encounter a bug, please provide as much information as possible and post an issue if it's not already there : https://github.com/solar3s/goregen/issues - if you're not sure, slack.
+
+Installation pre-requisites
+---------------------------
+
+2 bricks are needed for `goregen` to work  
   * your platform's driver for communicating with your usb/serial device  
-  * `avrdude` program, if you don't already have it from Arduino IDE, which is used to upload specific arduino code to the Regenbox
+  * `avrdude` program, if you don't already have it from Arduino IDE, which is used to upload c++ code to the Regenbox
   * OR, as an alternative to `avrdude`, the [Arduino IDE](https://www.arduino.cc/en/main/software)
 
 
 ### USB to serial driver
 #### on windows
-so far, the automatic installer from windows update has been working. Simply plug-in the device and wait for windows to install the driver. In the end you should be able to see the device in the Printers & Devices section from Configuration Panel.
+windows automatic update should work. Simply plug-in the device and wait for windows to install the driver automatically. You should be able to see the device in the `Printers & Devices` section from `Configuration Panel` as a serial device on port COMX.
+
+If that's not the case, here is a pair of drivers that you can try, until you see your device (beware though, depending on the Arduino chip you have and where it came from some drivers work, others don't)
+http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=225&pcid=41  
+http://www.ftdichip.com/FTDrivers.htm  
 
 #### on osx
 here is a list of osx drivers that could or could not work, try them in order :
@@ -63,8 +78,13 @@ via `apt-get`
 ### Arduino IDE
 As an alternative to `avrdude`, you can install the complete Arduino IDE from their website: https://www.arduino.cc/en/main/software, which among other great things should contain the avrdude binary for your architecture in `<path/to/Arduino>/hardware/tools/avr/bin/avrdude` on unix systems, and something similar for windows.
 
-Contributing
-------------
+Flash Arduino (for the welders & other OEM Arduino unwrappers)
+--------------------------------------------------------------
 
-The project is oh-so-young and needs help from everyone.  
-Testing and documenting comes to mind, this very wiki for instance needs love & feedback, any form of contribution to the main code-base is also definitely welcome, for now no specifics are in place but come say hi on slack.
+To upload `goregen`'s firmware on a brand new Arduino (or to flash again a not-brand-new Arduino), you need to run  
+`$ todo`
+
+If `avrdude` isn't found in your environment's path, a direct path to the binary will be asked. Navigate either to where you downloaded/installed avrdude, or if you went the Arduino way, it should be somewhere around `C:\todo`.
+
+`avrdude not found. Provide full path to avrdude executable: `
+
