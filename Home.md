@@ -1,4 +1,4 @@
-[![FR](https://user-images.githubusercontent.com/1699009/26895519-243d689e-4bc2-11e7-8f21-ba912c37d136.png) v.f.](https://github.com/)
+[![FR](https://user-images.githubusercontent.com/1699009/26895519-243d689e-4bc2-11e7-8f21-ba912c37d136.png) v.f.](https://github.com/solar3s/goregen/wiki/Maison)
 
 This is a quick overview of how to install the pre-requisite software to successfully get in touch with your own Regenbox via `goregen`  
 
