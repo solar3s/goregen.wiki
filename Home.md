@@ -46,6 +46,7 @@ here is a list of osx drivers that could or could not work, try them in order :
 
 Other useful resources: 
 - http://forum.arduino.cc/index.php?topic=101052.0
+- http://www.homautomation.org/2015/02/05/how-to-use-arduinos-with-ch340g-ch341g-serialusb-ftdi-chip/
 
 #### on linux
 drivers are included by default in recent linux kernel (2.6 onwards I think), so you should be ok on this end. To check that your device is properly recognized, plug it in and run `dmesg`, or simply check the existence of /dev/ttyUSB* or similar
