@@ -1,4 +1,4 @@
-[![FR](https://user-images.githubusercontent.com/1699009/26895519-243d689e-4bc2-11e7-8f21-ba912c37d136.png) v.f.](https://github.com/solar3s/goregen/wiki/Maison)
+[![FR](https://user-images.githubusercontent.com/1699009/26895519-243d689e-4bc2-11e7-8f21-ba912c37d136.png) v.f.](https://github.com/solar3s/goregen/wiki/Driver-installation-FR)
 
 Before being able to communicate with your Regenbox, drivers must be installed. This is dependant on your OS/Architecture, and some might encounter more issues than other in doing so.
 
