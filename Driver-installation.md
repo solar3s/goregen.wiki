@@ -7,19 +7,25 @@ USB to serial driver
 ### on windows
 windows automatic update should work. Simply plug-in the device and wait for windows to install the driver automatically. You should be able to see the device in the `Printers & Devices` section from `Configuration Panel` as a serial device on port COMX.
 
-If that's not the case, here is a pair of drivers that you can try, until you see your device (beware though, depending on the Arduino chip you have and where it came from some drivers work, others don't)
+If that's not the case, here is a pair of drivers that you can try, beware though these have been tested on Win7 on the CH340 clone with no success, it should work on original Arduino Nano boards :  
 http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=225&pcid=41  
 http://www.ftdichip.com/FTDrivers.htm  
 
 ### on osx
-here is a list of osx drivers that could or could not work, try them in order :
+#### ch340 clone (the one shipped by default with regenbox)
+Some people have seen these driver work for the ch340 on osx, some have more trouble, you need to hack around these drivers a bit and see for yourself
 - http://www.codenuke.net/2015/01/nodemcu-install-ch340-usb-to-serial-for-yosemite.html
+- https://blog.sengotta.net/signed-mac-os-driver-for-winchiphead-ch340-serial-bridge/  
+
+Other resources ch340 chips:  
+- http://forum.arduino.cc/index.php?topic=101052.0
+- http://www.homautomation.org/2015/02/05/how-to-use-arduinos-with-ch340g-ch341g-serialusb-ftdi-chip/
+
+#### original Arduino
+These should work properly with original Arduino Nano
 - http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=229&pcid=41
 - http://www.ftdichip.com/Support/Documents/InstallGuides.htm
 
-Other useful resources: 
-- http://forum.arduino.cc/index.php?topic=101052.0
-- http://www.homautomation.org/2015/02/05/how-to-use-arduinos-with-ch340g-ch341g-serialusb-ftdi-chip/
 
 ### on linux
 drivers are included by default in recent linux kernel (2.6 onwards I think), so you should be ok on this end. To check that your device is properly recognized, plug it in and run `dmesg`, or simply check the existence of /dev/ttyUSB* or similar
