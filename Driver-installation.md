@@ -13,9 +13,10 @@ http://www.ftdichip.com/FTDrivers.htm
 
 ### on osx
 #### ch340 clone (the one shipped by default with regenbox)
-Some people have seen these driver work for the ch340 on osx, some have more trouble, you need to hack around these drivers a bit and see for yourself
-- http://www.codenuke.net/2015/01/nodemcu-install-ch340-usb-to-serial-for-yosemite.html
+Some people have seen these driver work for the ch340 on osx, some have more trouble, you need to hack around these blog posts a bit and see for yourself
+- http://www.homautomation.org/2015/02/05/how-to-use-arduinos-with-ch340g-ch341g-serialusb-ftdi-chip/  
 - https://blog.sengotta.net/signed-mac-os-driver-for-winchiphead-ch340-serial-bridge/  
+- http://www.codenuke.net/2015/01/nodemcu-install-ch340-usb-to-serial-for-yosemite.html
 
 Other resources ch340 chips:  
 - http://forum.arduino.cc/index.php?topic=101052.0
