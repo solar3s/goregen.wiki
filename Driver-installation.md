@@ -7,9 +7,12 @@ USB to serial driver
 ### on windows
 windows automatic update should work. Simply plug-in the device and wait for windows to install the driver automatically. You should be able to see the device in the `Printers & Devices` section from `Configuration Panel` as a serial device on port COMX.
 
-If that's not the case, here is a pair of drivers that you can try, beware though these have been tested on Win7 on the CH340 clone with no success, it should work on original Arduino Nano boards :  
-http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=225&pcid=41  
-http://www.ftdichip.com/FTDrivers.htm  
+If that's not the case, try these for CH341 (shipped in your Regenbox)
+- http://www.mediafire.com/file/c9pyi2u7g93iqt6/CH341SER.ZIP  
+
+If you happen to have an original Arduino, try one of these
+- http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=225&pcid=41  
+- http://www.ftdichip.com/FTDrivers.htm  
 
 ### on osx
 #### ch340 clone (the one shipped by default with regenbox)
